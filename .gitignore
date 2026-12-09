@@ -1,0 +1,5 @@
+.pio/
+.vscode/
+.DS_Store
+# Local generated code graph
+graphify-out/
